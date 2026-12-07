@@ -159,6 +159,7 @@ def file_chunks(path, size=4096):
     with open(path, "rb") as f:
         while True:
             data = f.read(size)
+            time.sleep(1)
             if not data:
                 return
             yield data
