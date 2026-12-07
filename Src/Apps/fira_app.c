@@ -310,10 +310,11 @@ static void report_cb(const struct ranging_results *results, void *user_data)
     len += snprintf(&str_result->str[len], str_result->len - len, "}\r\n");
     reporter_instance.print((char *)str_result->str, len);
 
-    if(cir_capture_is_enabled()){ // Capture CIR only
+    if(cir_capture_is_enabled() && cir_captured_frame_valid == true){ // Capture CIR only
         //fira_uwb_get_mcps_diag(&diag_result);
         //cir_capture_add_mcps_diag(&diag_result);
         port_tx_msg(cir_captured_frame, CIR_FRAME_LENGTH);
+        cir_captured_frame_valid = false;
         return;
     }
     

@@ -32,6 +32,7 @@
 /* Capture 1 out of every CIR_CAPTURE_DECIMATE qualifying received frames (1 = all). */
 #define CIR_CAPTURE_DECIMATE 10
 extern uint8_t cir_captured_frame[];
+extern volatile bool cir_captured_frame_valid;
 
 void cir_capture_set_enabled(bool enable);
 bool cir_capture_is_enabled(void);

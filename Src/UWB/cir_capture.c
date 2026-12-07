@@ -15,6 +15,7 @@
 /* One buffer holds header + payload. dwt_readaccdata() returns a dummy first byte, so we read
  * into the slot just before the payload and then overwrite that byte with the last header byte. */
 uint8_t cir_captured_frame[CIR_FRAME_LENGTH];
+volatile bool cir_captured_frame_valid = false;
 
 static volatile bool enabled = false;
 static uint32_t seq = 0;
@@ -85,6 +86,7 @@ void cir_capture_frame(uint64_t rx_timestamp, int acc_len)
     put_u32(&cir_captured_frame[24], (uint32_t)(rx_timestamp >> 32));
     memset(&cir_captured_frame[28], 0, CIR_FRAME_HEADER_LEN - 28);
 
+    cir_captured_frame_valid = true;
     /* Copies the whole frame into the report ring buffer (dropped as a unit if it does not fit). */
     //port_tx_msg(cir_captured_frame, (int)sizeof(cir_captured_frame));
 }
