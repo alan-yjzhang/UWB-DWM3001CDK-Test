@@ -30,7 +30,7 @@
 
 #define CIR_FRAME_LENGTH (CIR_FRAME_HEADER_LEN + CIR_NUM_SAMPLES * SAMPLE_BYTES)
 /* Capture 1 out of every CIR_CAPTURE_DECIMATE qualifying received frames (1 = all). */
-#define CIR_CAPTURE_DECIMATE 10
+#define CIR_CAPTURE_DECIMATE 1
 extern uint8_t cir_captured_frame[];
 extern volatile bool cir_captured_frame_valid;
 
