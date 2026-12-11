@@ -1,0 +1,43 @@
+Decawave device ID = 0xdeca0302                                                                 
+Decawave lotID = 0x00000000, partID = 0xceb08d35                                                
+
+                                                                                              
+JS00F5{"Info":{                                                                                 
+"Device":"DWM3001CDK - DW3_QM33_SDK - FreeRTOS",                                                
+"Current App":"STOP",                                                                           
+"Version":"0.1.1-261119",                                                                       
+"Build":"Nov 19 2026 16:17:56",                                                                 
+"Apps":["RESPF","INITF"],                                                                       
+"Driver":"DW3XXX Device Driver Version 06.00.14",                                               
+"UWB stack":"R11.9.2"}}                                     
+
+JS0053{"TX POWER":{                                                                             
+"PWR":"0x8A8A8A8A",                                                                             
+"PGDLY":"0x00000034",                                                                           
+"PGCOUNT":"0x00000000"}}
+
+
+CURRENT ANTENNA_TYPE:                                                                           
+PORT1: CUSTOM                                                                                   
+PORT2: CUSTOM                                                                                   
+PORT3: NONE                                                                                     
+PORT4: NONE  
+
+
+JS00BE{"UWB PARAM":{                                                                            
+"CHAN":9,                                                                                       
+"PLEN":64,                                                                                      
+"PAC":8,                                                                                        
+"TXCODE":9,                                                                                     
+"RXCODE":9,                                                                                     
+"SFDTYPE":3,                                                                                    
+"DATARATE":6810,                                                                                
+"PHRMODE":0,                                                                                    
+"PHRRATE":0,                                                                                    
+"SFDTO":65,                                                                                     
+"STSMODE":0,                                                                                    
+"STSLEN":64,                                                                                    
+"PDOAMODE":1}}     
+
+
+
