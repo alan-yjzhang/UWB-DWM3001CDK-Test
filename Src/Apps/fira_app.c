@@ -85,7 +85,7 @@ extern void pdoaupdate_lut(void);
 #if CONFIG_PEG_UWB == 1
 #define OUTPUT_PDOA_ENABLE (1)
 #else
-#define OUTPUT_PDOA_ENABLE (1)
+#define OUTPUT_PDOA_ENABLE (0)
 #endif
 
 static struct uwbmac_context *uwbmac_ctx = NULL;
